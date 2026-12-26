@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090611">
+  <title>Happy New Year, Nadja Lyn</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <audio id="bg-music" src="music.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Play music">music: off</button>
+
+  <main class="shell">
+    <section class="intro-screen" id="intro-screen">
+      <p class="overline">A NEW YEAR SURPRISE</p>
+      <h1>For <span>Nadja Lyn Razon</span></h1>
+      <p class="intro-copy">A little something made just for you.</p>
+      <button class="primary-button" id="start-button" type="button">Open your surprise</button>
+      <p class="hint">Turn on the music for the full experience.</p>
+    </section>
+
+    <section class="countdown-screen hidden" id="countdown-screen" aria-live="polite">
+      <p class="overline">A LITTLE COUNTDOWN</p>
+      <div class="count-number" id="count-number">10</div>
+      <p class="intro-copy">Something special is waiting for you.</p>
+    </section>
+
+    <section class="letters-screen hidden" id="letters-screen">
+      <p class="overline">HAPPY NEW YEAR 2027</p>
+      <h1>Choose an <span>envelope</span></h1>
+      <p class="intro-copy">I made four little letters for you. Open them one by one.</p>
+
+      <div class="envelope-grid">
+        <button class="envelope-card" type="button" data-letter="0">
+          <span class="envelope-art"><span class="envelope-flap"></span><span class="envelope-heart"></span></span>
+          <span class="envelope-title">a letter for my nadj</span>
+          <span class="envelope-subtitle">open letter 01</span>
+        </button>
+        <button class="envelope-card" type="button" data-letter="1">
+          <span class="envelope-art"><span class="envelope-flap"></span><span class="envelope-heart"></span></span>
+          <span class="envelope-title">a letter for my baby</span>
+          <span class="envelope-subtitle">open letter 02</span>
+        </button>
+        <button class="envelope-card" type="button" data-letter="2">
+          <span class="envelope-art"><span class="envelope-flap"></span><span class="envelope-heart"></span></span>
+          <span class="envelope-title">madambaby</span>
+          <span class="envelope-subtitle">open letter 03</span>
+        </button>
+        <button class="envelope-card" type="button" data-letter="3">
+          <span class="envelope-art"><span class="envelope-flap"></span><span class="envelope-heart"></span></span>
+          <span class="envelope-title">asawa ko</span>
+          <span class="envelope-subtitle">open letter 04</span>
+        </button>
+      </div>
+      <p class="footer-note">Made with love, for Nadj.</p>
+    </section>
+  </main>
+
+  <div class="letter-modal hidden" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-heading">
+    <div class="letter-panel">
+      <button class="close-button" id="close-letter" type="button" aria-label="Close letter">×</button>
+      <p class="overline">JUST FOR YOU</p>
+      <h2 id="letter-heading">a letter for my nadj</h2>
+      <div class="letter-copy" id="letter-copy"></div>
+      <div class="letter-navigation">
+        <button class="secondary-button" id="previous-letter" type="button">Previous</button>
+        <span id="letter-count">01 / 04</span>
+        <button class="secondary-button" id="next-letter" type="button">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
